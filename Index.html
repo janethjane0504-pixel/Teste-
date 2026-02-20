@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Consultoria Exemplo - Soluções Estratégicas para Empresas</title>
+    <meta name="description" content="Consultoria Exemplo oferece soluções estratégicas, gestão de processos e treinamentos corporativos para empresas de todos os portes.">
+    <meta name="keywords" content="consultoria, consultoria empresarial, gestão de processos, treinamento corporativo, estratégia empresarial">
+    <meta name="author" content="Consultoria Exemplo">
+
+    <!-- Open Graph (para redes sociais) -->
+    <meta property="og:title" content="Consultoria Exemplo - Soluções Estratégicas">
+    <meta property="og:description" content="Consultoria Exemplo oferece soluções estratégicas e treinamento corporativo para empresas de todos os portes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seu-usuario.github.io/nome-do-repositorio/">
+    <meta property="og:image" content="https://via.placeholder.com/600x315">
+
+    <style>
+        /* Global */
+        body { font-family: Arial,sans-serif; margin:0; padding:0; background:#f7f7f7; color:#333; }
+        header { background:#1a73e8; color:white; text-align:center; padding:30px 20px; }
+        header h1 { margin:0; font-size:2em; }
+        nav { display:flex; justify-content:space-between; align-items:center; background:#155ab6; padding:0 20px; position:sticky; top:0; z-index:1000; }
+        nav .logo { color:white; font-weight:bold; text-decoration:none; padding:15px 0; }
+        nav ul { list-style:none; display:flex; margin:0; padding:0; }
+        nav ul li { margin-left:20px; }
+        nav ul li a { color:white; text-decoration:none; font-weight:bold; padding:15px 10px; display:block; }
+        nav ul li a:hover { background:#0f3f84; border-radius:5px; }
+        .hamburger { display:none; flex-direction:column; cursor:pointer; }
+        .hamburger div { width:25px; height:3px; background:white; margin:4px; }
+        @media(max-width:768px){ nav ul { display:none; flex-direction:column; width:100%; background:#155ab6; } nav ul.show{ display:flex; } .hamburger{ display:flex; } nav ul li { margin:0; } }
+
+        section { padding:60px 20px; text-align:center; }
+        section h2 { color:#1a73e8; margin-bottom:20px; }
+        .cards { display:flex; justify-content:center; flex-wrap:wrap; gap:20px; }
+        .card { background:white; padding:25px; width:300px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s, box-shadow 0.3s; }
+        .card:hover { transform:translateY(-5px); box-shadow:0 8px 25px rgba(0,0,0,0.2); }
+        .btn { display:inline-block; padding:10px 20px; margin-top:15px; color:white; background:#1a73e8; border:none; border-radius:5px; text-decoration:none; font-weight:bold; cursor:pointer; }
+        .btn:hover { background:#155ab6; }
+
+        /* Form */
+        form { max-width:500px; margin:auto; text-align:left; }
+        form input, form textarea { width:100%; padding:12px; margin:8px 0; border-radius:6px; border:1px solid #ccc; box-sizing:border-box; resize:vertical; }
+        form button { width:100%; background:#1a73e8; color:white; padding:14px; border:none; border-radius:6px; cursor:pointer; font-size:16px; }
+        form button:hover { background:#155ab6; }
+
+        footer { background:#1a73e8; color:white; text-align:center; padding:25px 0; }
+
+        .testimonial-text { font-style:italic; }
+
+        /* Gallery */
+        .gallery { display:flex; justify-content:center; flex-wrap:wrap; gap:15px; }
+        .gallery img { width:250px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.3s; }
+        .gallery img:hover { transform:scale(1.05); }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Consultoria Exemplo</h1>
+        <p>Soluções estratégicas para o crescimento do seu negócio</p>
+    </header>
+
+    <!-- Nav -->
+    <nav>
+        <a href="#" class="logo">Consultoria</a>
+        <div class="hamburger" onclick="toggleMenu()"><div></div><div></div><div></div></div>
+        <ul id="nav-links">
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#testimonials">Depoimentos</a></li>
+            <li><a href="#cases">Cases</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- About -->
+    <section id="about">
+        <h2>Sobre a Consultoria</h2>
+        <p>Nossa consultoria oferece soluções estratégicas personalizadas para empresas de todos os portes. Especialistas em processos, produtividade e redução de custos.</p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Nossos Serviços</h2>
+        <div class="cards">
+            <div class="card"><h3>Consultoria Estratégica</h3><p>Planejamento e análise para crescimento sustentável.</p><button class="btn">Saiba Mais</button></div>
+            <div class="card"><h3>Gestão de Processos</h3><p>Melhoria de processos internos para eficiência e produtividade.</p><button class="btn">Saiba Mais</button></div>
+            <div class="card"><h3>Treinamentos Corporativos</h3><p>Capacitação de equipes para desenvolver habilidades estratégicas.</p><button class="btn">Saiba Mais</button></div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <h2>Depoimentos de Clientes</h2>
+        <div class="cards">
+            <div class="card"><p class="testimonial-text">"A Consultoria Exemplo aumentou nossa produtividade em 40%!"</p><p>- João Silva, CEO Empresa X</p></div>
+            <div class="card"><p class="testimonial-text">"Profissionais altamente qualificados, entregando resultados concretos."</p><p>- Maria Fernandes, Diretora Empresa Y</p></div>
+        </div>
+    </section>
+
+    <!-- Cases -->
+    <section id="cases">
+        <h2>Cases de Sucesso</h2>
+        <div class="cards">
+            <div class="card"><h3>Case 1</h3><p>Aumentamos a produtividade da empresa em 35% com soluções estratégicas.</p></div>
+            <div class="card"><h3>Case 2</h3><p>Redução de custos operacionais em 20% com otimização de processos.</p></div>
+        </div>
+        <h3>Galeria</h3>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/250x150" alt="Imagem Case 1">
+            <img src="https://via.placeholder.com/250x150" alt="Imagem Case 2">
+            <img src="https://via.placeholder.com/250x150" alt="Imagem Case 3">
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Entre em Contato</h2>
+        <form id="contact-form">
+            <label for="name">Nome:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Mensagem:</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="form-status" style="text-align:center; margin-top:10px;"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Consultoria Exemplo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Menu hamburger
+        function toggleMenu() {
+            document.getElementById('nav-links').classList.toggle('show');
+        }
+
+        // Validação e envio simulado
+        document.getElementById('contact-form').addEventListener('submit', function(e){
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            if(name && email && message){
+                document.getElementById('form-status').innerText = "Mensagem enviada com sucesso!";
+                document.getElementById('contact-form').reset();
+            } else {
+                document.getElementById('form-status').innerText = "Por favor, preencha todos os campos.";
+            }
+        });
+    </script>
+
+</body>
+</html>
